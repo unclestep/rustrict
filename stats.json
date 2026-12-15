@@ -1,0 +1,73 @@
+{
+  "crux_yyyymm": 202611,
+  "raw_normalized": {
+    "ru_blocked": 1712160,
+    "ru_forbidden": 1742
+  },
+  "ru_forbidden_dropped_ru_host": 7,
+  "subdomain_farms_dropped": 266149,
+  "after_crux": 13239,
+  "dns_geo_dropped": {
+    "dead": 440,
+    "ru_hosted": 715
+  },
+  "deterministic_dropped": {
+    "feed": 5296,
+    "mirror_cluster": 860,
+    "rule:gambling": 498,
+    "rule:porn": 272,
+    "rule:gambling_tld": 80,
+    "rule:piracy_kino": 445,
+    "rule:illicit_ru": 39,
+    "rule:probiv_leaks": 34,
+    "rule:adult_tld": 14
+  },
+  "tainted_cohosted_ips": 248,
+  "domain_ml_auc": 0.953,
+  "scoring_dropped": {
+    "sem:porn": 278,
+    "sem:gambling": 186,
+    "sem:piracy_kino": 147,
+    "probe:dead": 89,
+    "sem:probiv_deanon": 76,
+    "sem:illicit_substances": 69,
+    "html:porn": 68,
+    "dga:leetspeak": 54,
+    "ml:domain_high": 54,
+    "mail_only_spam": 48,
+    "html:gambling": 46,
+    "html:ssrf": 41,
+    "rep:cohosted_junk_ip": 36,
+    "html:piracy_kino": 34,
+    "html:meta_adult": 31,
+    "ml:content_high": 30,
+    "dga:random_chars": 25,
+    "rep:bad_ip": 23,
+    "html:redirect_feed": 21,
+    "ml:domain_med": 18,
+    "ml:content_med": 16,
+    "grey:no_html_suspicious": 14,
+    "html:redirect_rule:gambling": 10,
+    "rep:bad_asn": 6,
+    "html:redirect_rule:porn": 3,
+    "taint:stem": 2,
+    "mx:non_html_mail": 2,
+    "html:redirect_rule:piracy_kino": 2,
+    "html:redirect_rule:gambling_tld": 1
+  },
+  "version": "202612150044",
+  "output": {
+    "ru_blocked": 2895,
+    "ru_forbidden": 1735,
+    "split_domains": 4626,
+    "split_ips": 675,
+    "geoip_categories": {
+      "FACEBOOK": 123,
+      "GOOGLE": 398,
+      "NETFLIX": 122,
+      "PRIVATE": 28,
+      "TELEGRAM": 12,
+      "TWITTER": 20
+    }
+  }
+}
